@@ -2,15 +2,15 @@
 🗝️ Jabberwock — Black Souls
 
 ☾ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ☽
-🕯️ MODEL STATS
+🕯️ MODEL DATA
 
-† Vertices　　 ?
+† Vertices　　 1,505
 
-‡ Edges　　　 ?
+‡ Edges　　　 2,533
 
-† Faces　　　 ?
+† Faces　　　 1,069
 
-‡ Triangles　　?
+‡ Triangles　　2,298
 
 ☾ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ☽
 
