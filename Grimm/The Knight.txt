@@ -1,0 +1,17 @@
+☾ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ☽
+🗝️ The Knight — Black Souls
+
+☾ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ☽
+🕯️ MODEL DATA
+
+† Vertices　　 1703
+
+‡ Edges　　　 3232
+
+† Faces　　　 1550
+
+‡ Triangles　　2944
+
+☾ ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ ☽
+
+˚₊‧ Made by Fvkaru with lots of love ♡ ‧₊˚
